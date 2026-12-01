@@ -1,12 +1,4 @@
-# quarto
 /.quarto/
-/_site/
-wip/_site/
-*_files/
-/site_libs/
+**/*.quarto_ipynb
 
-# R
-.Rproj.user
-.Rhistory
-.RData
-.Ruserdata
+wip/_site/

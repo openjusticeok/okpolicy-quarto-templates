@@ -1,11 +1,28 @@
-title: okpolicy-website-template
-author: okpolicy
-version: 1.0.0
+version: 1.1.0
 quarto-required: ">=1.2.0"
 contributes:
+  # project type defaults shared by every site built on this template
+  project:
+    project:
+      type: website
+      output-dir: reports/_site
+    website:
+      favicon: favicon.gif
+      search: false
+      # link previews: the opi logo is shown by default when a link to a page is
+      # ... shared on socials. the urls point at the logo on public templates repo
+      open-graph:
+        image: https://raw.githubusercontent.com/openjusticeok/okpolicy-quarto-templates/main/okpolicy-website-template/www/okpi-square.png
+      twitter-card:
+        image: https://raw.githubusercontent.com/openjusticeok/okpolicy-quarto-templates/main/okpolicy-website-template/www/okpi-square.png
+        card-style: summary
+    format: okpolicy-website-template-html
+  # format defaults shared by every document in this project type
   formats:
     html:
+      theme: [yeti, custom.scss]
       template-partials:
         - title-block.html
       embed-resources: false
-      theme: [yeti, custom.scss]
+      css: draft.css
+      include-before-body: draft-banner.html

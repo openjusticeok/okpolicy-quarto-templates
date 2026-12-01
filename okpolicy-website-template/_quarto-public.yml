@@ -16,4 +16,4 @@ project:
 format:
   okpolicy-website-template-html:
     css:
-      - public.css
+      - _extensions/okpolicy-website-template/public.css

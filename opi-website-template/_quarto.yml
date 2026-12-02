@@ -1,0 +1,24 @@
+project:
+  type: opi-website-template
+  render:
+    - "*.qmd"
+    - "!wip/"
+
+website:
+  title: "Oklahoma Policy Institute"
+  navbar:
+    background: "#2f507f"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: About
+      - text: Reports
+        menu:
+          - href: report-1/index.qmd
+            text: "Report 1"
+          - href: report-2/index.qmd
+            text: "Report 2"
+
+format:
+  opi-website-template-html:
+    toc: true

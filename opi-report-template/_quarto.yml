@@ -1,0 +1,9 @@
+project:
+  type: default
+
+format:
+  opi-report-template-html:
+    css:
+      - draft.css
+    include-before-body:
+      - draft-banner.html
